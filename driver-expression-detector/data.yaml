@@ -1,0 +1,12 @@
+# YOLOv8 dataset configuration for driver expression detection
+# Dataset directories are structured under driver-expression-detector/dataset.
+path: dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 3
+names:
+  0: angry
+  1: drowsy
+  2: sad

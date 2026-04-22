@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+driver-expression-detector.zip
+yolov8n.pt
+
+runs/
+driver-expression-detector/runs/
+
+driver-expression-detector/dataset/
+driver-expression-detector/dataset_raw/
+driver-expression-detector/dataset_raw_removed/
